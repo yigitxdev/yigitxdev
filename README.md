@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:6C63FF&height=120&section=header" alt="Mavi ve mor dalga" width="100%" />
   
   # Selam, ben Yiğit 👋
 
