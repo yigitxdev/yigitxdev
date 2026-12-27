@@ -41,7 +41,7 @@ Flutter · React Native
 
 **Bot & otomasyon**
 
-![Discord, JavaScript ve Python](https://skillicons.dev/icons?i=discord,js,python)
+![Discord, JavaScript, TypeScript ve Python](https://skillicons.dev/icons?i=discord,js,ts,python)
 
 Discord.js · Discord.py
 
