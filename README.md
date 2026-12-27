@@ -1,6 +1,8 @@
-# Selam, ben Yiğit 👋
+<div align="center">
+  
+  # Selam, ben Yiğit 👋
 
-![Web, mobil ve Discord bot geliştiricisi](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B9DFF&width=560&lines=Web+Developer;Mobile+Developer;Discord+Bot+Developer)
+![Web, mobil ve Discord bot geliştiricisi](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B9DFF&width=560&lines=Web+Developer;Mobile+Developer;Discord+Bot+Developer&center=true)
 
 **Self-taught developer** · Web · Mobil · Bot
 
@@ -12,9 +14,9 @@ Modern web uygulamaları, çapraz platform mobil projeler ve Discord botları ü
 
 Kendi kendime öğrenen bir geliştiriciyim. Yeni teknolojileri deneyerek ve proje üreterek gelişiyorum.
 
-- **Web:** Kullanıcı arayüzleri ve web uygulamaları geliştiriyorum.
-- **Mobil:** Çapraz platform mobil deneyimler üzerinde çalışıyorum.
-- **Bot & otomasyon:** Discord API ile özel botlar ve otomasyon araçları kodluyorum.
+**Web:** Kullanıcı arayüzleri ve web uygulamaları geliştiriyorum.<br>
+**Mobil:** Çapraz platform mobil deneyimler üzerinde çalışıyorum.<br>
+**Bot & otomasyon:** Discord API ile özel botlar ve otomasyon araçları kodluyorum.
 
 Frontend ekosistemi, Flutter, Discord bot mimarileri ve JavaScript hakkında konuşabiliriz.
 
@@ -49,3 +51,6 @@ Discord.js · Discord.py
 ![Yiğit'in GitHub katkı serisi](https://github-readme-streak-stats.herokuapp.com/?user=yigitxdev&theme=tokyonight&hide_border=true)
 
 [Projelerime göz at →](https://github.com/yigitxdev?tab=repositories)
+
+
+</div>
